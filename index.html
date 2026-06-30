@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic News Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header id="navbar">
+    <div class="logo"> 📰 NewsHub</div>
+    <nav>
+      <ul>
+          <li data-category="all">All News</li>
+        <li data-category="technology">Technology</li>
+        <li data-category="science">Science</li>
+        <li data-category="business">Business</li>
+        <li data-category="health">Health</li>
+        <li data-category="sports">Sports</li>
+      </ul>
+    </nav>
+    <div class="search-container">
+      <input type="text" id="search" placeholder="Search news...">
+        <button id="darkModeToggle">🌙</button>
+        <button class="menu-toggle">☰</button>
+
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h2 id="hero-title">Breaking News Title</h2>
+      <p id="hero-subtitle"></p>
+      <div class="meta">
+        <span id="hero-time">⏱ </span> | 
+        <span id="hero-publisher">Publisher Name</span>
+      </div>
+      <button id="hero-btn">Read Full News</button>
+    </div>
+  </section>
+
+  <!-- News Container -->
+  <main>
+    <div id="news-container" class="news-grid"></div>
+  </main>
+
+  <footer>
+      <p>&copy; 2025 Top News. All rights reserved. | Powered by <a href="https://newsapi.org/" target="_blank">NewsAPI.org</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
